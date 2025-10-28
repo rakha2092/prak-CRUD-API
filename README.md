@@ -72,4 +72,4 @@ memanggil apiservise.delete pada main yang digunakan untuk menghapus user, fungs
 ![read](img/output3.jpg)
 
 # KESIMPULAN
-Dari hasil praktikum yang telah dilakukan, dapat disimpulkan bahwa penggunaan API eksternal dalam Flutter memungkinkan aplikasi berinteraksi langsung dengan server untuk mengambil dan mengirim data. Melalui penerapan operasi CRUD (Create, Read, Update, Delete), mahasiswa dapat memahami cara kerja komunikasi antara aplikasi dan API menggunakan HTTP request."# prak-CRUD-API"  
+Dari hasil praktikum yang telah dilakukan, dapat disimpulkan bahwa penggunaan API eksternal dalam Flutter memungkinkan aplikasi berinteraksi langsung dengan server untuk mengambil dan mengirim data. Melalui penerapan operasi CRUD (Create, Read, Update, Delete), mahasiswa dapat memahami cara kerja komunikasi antara aplikasi dan API menggunakan HTTP request.
